@@ -1,0 +1,10 @@
+Es importante que las plataformas tecnológicas que usan las comunidades funcionen de
+ manera estable y segura porque muchas personas dependen de ellas para 
+comunicarse, participar y acceder a información. Cuando un servidor es estable, la
+plataforma permanece disponible y responde correctamente a las solicitudes de los
+usuarios. la seguridad protege los datos y evita accesos no autorizados
+o ataques informáticos, Una falla en el servidor puede interrumpir los servicios
+y afectar la confianza de la comunidad. 
+Es importante monitorear el sistema y registrar errores para detectar
+ problemas a tiempo. De esta manera segarantiza la continuidad del servicio y una
+mejor experiencia para los usuarios.

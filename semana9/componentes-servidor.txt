@@ -1,0 +1,16 @@
+SISTEMA OPERATIVO: Es el programa base que administra el hardware y permite que
+ otras aplicaciones funcionen.
+
+NODE.JS: Es un entorno que permite ejecutar JavaScript fuera del navegador.
+Se usa para crear servidores, APIs y herramientas del lado del backend.
+
+
+APLICACION SERVER.JS: Es el archivo que contiene el código del servidor. Su función
+ es recibir solicitudes de los usuarios, procesarlas y enviar respuestas.
+
+PUERTO: Es el punto de conexión que usa la aplicación para comunicarse en la red.
+Por ejemplo, 3000 o 8080 permiten acceder al servidor desde el navegador.
+
+
+LOGS: Son mensajes que muestra la aplicación para informar lo que está pasando.
+Sirven para depurar errores, revisar procesos y entender el funcionamiento del servidor.
